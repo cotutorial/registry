@@ -1,0 +1,99 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-002",
+  "summary": "Add the Registry and Flow 0.4 module",
+  "workstream": "application",
+  "classification": {
+    "kind": "FEATURE",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-002/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "packages/registry-flow/library/atlas107-readback/01-inventory.cotutorial.md",
+    "packages/registry-flow/library/atlas107-readback/02-history.cotutorial.md",
+    "packages/registry-flow/library/atlas107-readback/03-context.cotutorial.md",
+    "packages/registry-flow/library/atlas107-readback/04-native-local.cotutorial.md",
+    "packages/registry-flow/library/atlas107-readback/05-review-plan.cotutorial.md",
+    "packages/registry-flow/library/atlas107-readback/06-release-evidence.cotutorial.md",
+    "packages/registry-flow/library/atlas107-readback/probe.py",
+    "packages/registry-flow/library/integrity/01-integrity.cotutorial.md",
+    "packages/registry-flow/library/integrity/EVENT-CONTRACT.json",
+    "packages/registry-flow/library/integrity/delivery_state.py",
+    "packages/registry-flow/library/integrity/probe.py",
+    "packages/registry-flow/library/metrics/merge-latency.cotutorial.md",
+    "packages/registry-flow/library/metrics/metrics.py",
+    "packages/registry-flow/library/metrics/queue-alerts.cotutorial.md",
+    "packages/registry-flow/library/metrics/result-gaps.cotutorial.md"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "097021a6cdd2cbbe491778692685851067126cbe",
+    "targetBranch": "main",
+    "outcome": "The readback, integrity and metrics recipes of Registry & Flow 0.4 are in packages/registry-flow with their original bytes.",
+    "nonGoals": [
+      "Change the module, run a flow against a live system or grant any authority."
+    ],
+    "complexity": "L",
+    "estimatedMinutes": 30,
+    "budgets": {
+      "maxImplementationFiles": 15,
+      "maxAffectedComponents": 1,
+      "maxPublicInterfaceChanges": 0,
+      "maxRuntimeDependencies": 0
+    },
+    "architecture": {
+      "status": "accepted",
+      "decision": "Import the recipes first, because they have no dependency inside the module. The files stay unchanged, so SHA256SUMS still proves their origin.",
+      "components": [
+        {
+          "name": "application",
+          "paths": [
+            "packages/registry-flow/library/atlas107-readback/01-inventory.cotutorial.md",
+            "packages/registry-flow/library/atlas107-readback/02-history.cotutorial.md",
+            "packages/registry-flow/library/atlas107-readback/03-context.cotutorial.md",
+            "packages/registry-flow/library/atlas107-readback/04-native-local.cotutorial.md",
+            "packages/registry-flow/library/atlas107-readback/05-review-plan.cotutorial.md",
+            "packages/registry-flow/library/atlas107-readback/06-release-evidence.cotutorial.md",
+            "packages/registry-flow/library/atlas107-readback/probe.py",
+            "packages/registry-flow/library/integrity/01-integrity.cotutorial.md",
+            "packages/registry-flow/library/integrity/EVENT-CONTRACT.json",
+            "packages/registry-flow/library/integrity/delivery_state.py",
+            "packages/registry-flow/library/integrity/probe.py",
+            "packages/registry-flow/library/metrics/merge-latency.cotutorial.md",
+            "packages/registry-flow/library/metrics/metrics.py",
+            "packages/registry-flow/library/metrics/queue-alerts.cotutorial.md",
+            "packages/registry-flow/library/metrics/result-gaps.cotutorial.md"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      },
+      "rollback": "Revert the import commit. Nothing uses the module yet."
+    },
+    "runtimeDependencies": [],
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "cd packages/registry-flow && git ls-files . | xargs sha256sum"
+        ],
+        "evidence": "The sum of every imported file in this slice was compared with SHA256SUMS of the source package. The module tests run in the last slice."
+      }
+    ]
+  }
+}
