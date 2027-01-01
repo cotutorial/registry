@@ -1,0 +1,65 @@
+{
+  "files": {
+    "atlas.py": "18a05df06b5a7939451c73282be767c0e839e1b2b8e7721955600b956201110a",
+    "choose.py": "d857c49da1acd045b2cbba20026633186276e78ed3b3c142ac29bba549d6305b",
+    "compose.py": "07a519b69a524ee9efa2706c7747339016ef8f77ff8bf2bd3ec3d4a7d57b9294",
+    "delivery.py": "37a856668a545c28d34260743f2f8ed2104e372134f21c8ddf94c31d99d58fe8",
+    "event.schema.json": "b5bf7b15bfd4fbb36d279dbe4b3d2b5de2ae4a3616c00d8395c5b19f32612cbd",
+    "evidence.schema.json": "ea8692367c36fe29a609060e819f20a3dfbd4874854c7fe94dc50cf486e0d0cf",
+    "projection/assets.json": "d4334cdca1fa93eb8efbced0875462e8f91dc08fb237c067abb85f4144189481",
+    "projection/assets.json.meta.json": "2b5afe6cf575c3b0c26125f931f1d3edc4e9336bfe4655fc20c85f97a7e7e7f9",
+    "qualifier.py": "93e5539749f7ebd42d927dd5e57372c3342891262f21f9db8611b5595535e6d3",
+    "readback.schema.json": "38bb906754800fd5de4d616e3d5990cf48b5c01125bd64babc9897014e611556",
+    "routes.json": "bfae6a293d2eb9392f74883031f69cd99cc993bccb972d3bbf535530ff4c644e",
+    "rules.json": "f7609deb06f2e65636958d4582e97f843f844d2e55adfd1b5ef28ecf4dd745dc",
+    "sample/pr-projection.json": "005d94ca42c39c0e11fe62882fbbb3dbcec824c0cb4aead29c31f2aab9d8dbbc",
+    "start.sh": "6d6663340b9f1014ab97755d6591313e3a59089de08845e568a3cbd30e2390d5",
+    "steps.json": "5b5957ffb7c56412bbe90c8896a73ff30ababedb1f085d68eb947c676cbfea6a",
+    "steps.registry.policy": "c945f30330484a90742e40608c232f943eecbf6034d635b03c10209b131ed64d",
+    "versions": "5e44170d9eb59e7dda74e28d6aa38d00eb8a1f7c870e603666869465aa9cd990"
+  },
+  "flows": {
+    "inventory": {
+      "anomaly": "READBACK_GAP",
+      "contract_export": "9c5d4cc9b6321aa69896f91863d63cdc689d04bdee30cb2f62b745bf922da453",
+      "fixture_sha256": "2262e32e29957f91f5a8ab8a2c22a570e7c5aa120af4ef706e5eef8fcd8e9dfb",
+      "locator": "flows/inventory.json",
+      "request": "exact inventory and history",
+      "sha256": "21ce49e1863d6820adc176ccfbfa90034130ab576b49ca25f6ed9c9032b842ac",
+      "urn": "urn:cotutorial:flow:inventory"
+    },
+    "metrics": {
+      "anomaly": "QUEUE_ALERT",
+      "contract_export": "1804773e7ec7d499045712631f4eaee5309eca41e82192fa550efc1be8adb5af",
+      "fixture_sha256": "c259f69259fafb67e1dafef68b635ae4e462ad803062c85403af180912c16608",
+      "locator": "flows/metrics.json",
+      "request": "atlas.metrics-input/v1 runs",
+      "sha256": "51fca81cdf9152569d308c7ad68167014da682c6d7dee110e61caab48bc449c5",
+      "urn": "urn:cotutorial:flow:metrics"
+    },
+    "pull-request": {
+      "anomaly": "PR_GAP",
+      "contract_export": "f4884040d90f9918bb109c2421980df2354a935b194d0b2842ff377fdbbf6004",
+      "fixture_sha256": "e61b9e63826c1095754e44e00b1e65c2ebf02eaa7dee779a3d4ee32fe775ab17",
+      "locator": "flows/pull-request.json",
+      "request": "atlas.pr-evidence/v1 subject and exact head",
+      "sha256": "afa11bfc344849a49f5091060a4a0c5eb59a58a70cff20931ec5560ea74ed524",
+      "urn": "urn:cotutorial:flow:pull-request"
+    },
+    "tickets": {
+      "anomaly": "RECEIPT_GAP",
+      "contract_export": "cb666d2cef8fe0fd8a99ec197474d0aa2ecabeb3bebc8b8417f468b8878c7a6c",
+      "fixture_sha256": "3f73bc836612e829f91330e7f7456737cc707b2db26bac0c9d13fd5aeb8b9ac6",
+      "locator": "flows/tickets.json",
+      "request": "identity receipt and matching history",
+      "sha256": "f296fe3ef802dc5456db5a4731cb90959d271b455ff2e053d3f5499b5881d622",
+      "urn": "urn:cotutorial:flow:tickets"
+    }
+  },
+  "io": "tellmesh.uri2flow.io-contract/v1",
+  "procedure": "proc://cotutorial/tutorial/verify/v1",
+  "production": "HOLD",
+  "registry": "cotutorial.artifacts/registry/v1",
+  "schema": "cotutorial.local-manifest/v1",
+  "version": "0.4"
+}

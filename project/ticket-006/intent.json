@@ -1,0 +1,99 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-006",
+  "summary": "Add Registry and Flow code and tests",
+  "workstream": "application",
+  "classification": {
+    "kind": "FEATURE",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-006/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "packages/registry-flow/SHA256SUMS",
+    "packages/registry-flow/adoption.json",
+    "packages/registry-flow/atlas.py",
+    "packages/registry-flow/choose.py",
+    "packages/registry-flow/compose.py",
+    "packages/registry-flow/delivery.py",
+    "packages/registry-flow/demo.sh",
+    "packages/registry-flow/manifest.sh",
+    "packages/registry-flow/measure.py",
+    "packages/registry-flow/qualifier.py",
+    "packages/registry-flow/refresh_cards.py",
+    "packages/registry-flow/start.sh",
+    "packages/registry-flow/test_atlas.py",
+    "packages/registry-flow/test_delivery.py",
+    "packages/registry-flow/test_flow.py"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "b13c45dd14c19009b4ddbb3ee7ae42e5410d7c47",
+    "targetBranch": "main",
+    "outcome": "The selector code, tests and checksums of Registry & Flow 0.4 are in packages/registry-flow with their original bytes.",
+    "nonGoals": [
+      "Change the module, run a flow against a live system or grant any authority."
+    ],
+    "complexity": "L",
+    "estimatedMinutes": 30,
+    "budgets": {
+      "maxImplementationFiles": 15,
+      "maxAffectedComponents": 1,
+      "maxPublicInterfaceChanges": 0,
+      "maxRuntimeDependencies": 0
+    },
+    "architecture": {
+      "status": "accepted",
+      "decision": "Import the code last, because its tests and SHA256SUMS need every other file. The files stay unchanged, so SHA256SUMS still proves their origin.",
+      "components": [
+        {
+          "name": "application",
+          "paths": [
+            "packages/registry-flow/SHA256SUMS",
+            "packages/registry-flow/adoption.json",
+            "packages/registry-flow/atlas.py",
+            "packages/registry-flow/choose.py",
+            "packages/registry-flow/compose.py",
+            "packages/registry-flow/delivery.py",
+            "packages/registry-flow/demo.sh",
+            "packages/registry-flow/manifest.sh",
+            "packages/registry-flow/measure.py",
+            "packages/registry-flow/qualifier.py",
+            "packages/registry-flow/refresh_cards.py",
+            "packages/registry-flow/start.sh",
+            "packages/registry-flow/test_atlas.py",
+            "packages/registry-flow/test_delivery.py",
+            "packages/registry-flow/test_flow.py"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      },
+      "rollback": "Revert the import commit. Nothing uses the module yet."
+    },
+    "runtimeDependencies": [],
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "cd packages/registry-flow && sha256sum -c SHA256SUMS && bash start.sh"
+        ],
+        "evidence": "All 73 files match SHA256SUMS and the 27 offline tests pass."
+      }
+    ]
+  }
+}
