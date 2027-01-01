@@ -11,16 +11,4 @@ case "${1:-}" in
  '') mode=replay ;;
  *) exit 2 ;;
 esac
-qualify() {
- if [[ "$mode" == native ]]; then
-    python3 -B -m wellmanifest_registry.cli check steps.registry.policy >&2 || return $?
-    python3 -B compose.py "$@" || return $?
- else
-    python3 -EBs compose.py || return $?
- fi
- python3 -EBs -m unittest -v test_flow test_delivery test_atlas
-}
-rc=0
-[[ "${2:-}" == --contract ]] && evidence_mode=contract || evidence_mode=$mode
-qualify "$@" || rc=$?
-exec python3 -EBs delivery.py "$evidence_mode" "$rc"
+exec python3 -EBs delivery.py qualify "$mode" "$@"
