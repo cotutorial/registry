@@ -1,0 +1,99 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-003",
+  "summary": "Add Registry and Flow fixtures and diagnosis recipes",
+  "workstream": "application",
+  "classification": {
+    "kind": "FEATURE",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-003/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "packages/registry-flow/.gitignore",
+    "packages/registry-flow/fixtures/inventory.json",
+    "packages/registry-flow/fixtures/metrics.json",
+    "packages/registry-flow/fixtures/pull-request.json",
+    "packages/registry-flow/fixtures/tickets.json",
+    "packages/registry-flow/library/pr-diagnosis/pr-evidence.cotutorial.md",
+    "packages/registry-flow/library/pr-diagnosis/probe.py",
+    "packages/registry-flow/library/ticket-reconciliation-0.2/selfcheck.py",
+    "packages/registry-flow/library/ticket-reconciliation-0.2/test_reconcile.py",
+    "packages/registry-flow/library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md",
+    "packages/registry-flow/library/urt/pr-evidence.cotutorial.md",
+    "packages/registry-flow/sample/atlas-redacted.json",
+    "packages/registry-flow/sample/input.json",
+    "packages/registry-flow/sample/pr-projection.json",
+    "packages/registry-flow/sample/report.json"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "097021a6cdd2cbbe491778692685851067126cbe",
+    "targetBranch": "main",
+    "outcome": "The fixtures, samples and the remaining recipes of Registry & Flow 0.4 are in packages/registry-flow with their original bytes.",
+    "nonGoals": [
+      "Change the module, run a flow against a live system or grant any authority."
+    ],
+    "complexity": "L",
+    "estimatedMinutes": 30,
+    "budgets": {
+      "maxImplementationFiles": 15,
+      "maxAffectedComponents": 1,
+      "maxPublicInterfaceChanges": 0,
+      "maxRuntimeDependencies": 0
+    },
+    "architecture": {
+      "status": "accepted",
+      "decision": "Import test data and diagnosis recipes as one slice. The files stay unchanged, so SHA256SUMS still proves their origin.",
+      "components": [
+        {
+          "name": "application",
+          "paths": [
+            "packages/registry-flow/.gitignore",
+            "packages/registry-flow/fixtures/inventory.json",
+            "packages/registry-flow/fixtures/metrics.json",
+            "packages/registry-flow/fixtures/pull-request.json",
+            "packages/registry-flow/fixtures/tickets.json",
+            "packages/registry-flow/library/pr-diagnosis/pr-evidence.cotutorial.md",
+            "packages/registry-flow/library/pr-diagnosis/probe.py",
+            "packages/registry-flow/library/ticket-reconciliation-0.2/selfcheck.py",
+            "packages/registry-flow/library/ticket-reconciliation-0.2/test_reconcile.py",
+            "packages/registry-flow/library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md",
+            "packages/registry-flow/library/urt/pr-evidence.cotutorial.md",
+            "packages/registry-flow/sample/atlas-redacted.json",
+            "packages/registry-flow/sample/input.json",
+            "packages/registry-flow/sample/pr-projection.json",
+            "packages/registry-flow/sample/report.json"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      },
+      "rollback": "Revert the import commit. Nothing uses the module yet."
+    },
+    "runtimeDependencies": [],
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "cd packages/registry-flow && git ls-files . | xargs sha256sum"
+        ],
+        "evidence": "The sum of every imported file in this slice was compared with SHA256SUMS of the source package. The module tests run in the last slice."
+      }
+    ]
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "adapter": {
+    "qualification": "CONTRACT_ONLY",
+    "tutorial": {
+      "generator": "cotutorial.uri2flow-adapter/v1",
+      "id": "metrics",
+      "schema": "cotutorial.tutorial/v1",
+      "steps": [
+        {
+          "actions": [],
+          "actor": "machine",
+          "depends_on": [],
+          "description": "URI2Flow operation integrity",
+          "id": "integrity",
+          "inputs_urn": "urn:cotutorial:evidence:v1",
+          "kind": "read",
+          "logic_urn": "urn:cotutorial:atlas:integrity:logic:v1",
+          "outputs_urn": "urn:cotutorial:evidence:v1",
+          "requires_grant": false,
+          "runtimeRef": "sha256:54f59e94080050119da8627efddf0a28bf1ac62a62fb24c4a8c4d9d956c8f8dc",
+          "sensors": [],
+          "title": "integrity",
+          "triggers": [],
+          "uri": "proc://cotutorial/tutorial/verify/v1"
+        },
+        {
+          "actions": [],
+          "actor": "machine",
+          "depends_on": [
+            "integrity"
+          ],
+          "description": "URI2Flow operation inventory",
+          "id": "inventory",
+          "inputs_urn": "urn:cotutorial:evidence:v1",
+          "kind": "read",
+          "logic_urn": "urn:cotutorial:atlas:inventory:logic:v1",
+          "outputs_urn": "urn:cotutorial:evidence:v1",
+          "requires_grant": false,
+          "runtimeRef": "sha256:15d4a8223ce59c872bf81dd1ae0a187cd1b39c27ed6c00daff116928e4cccd7f",
+          "sensors": [],
+          "title": "inventory",
+          "triggers": [],
+          "uri": "proc://cotutorial/tutorial/verify/v1"
+        },
+        {
+          "actions": [],
+          "actor": "machine",
+          "depends_on": [
+            "inventory"
+          ],
+          "description": "URI2Flow operation history",
+          "id": "history",
+          "inputs_urn": "urn:cotutorial:evidence:v1",
+          "kind": "read",
+          "logic_urn": "urn:cotutorial:atlas:history:logic:v1",
+          "outputs_urn": "urn:cotutorial:evidence:v1",
+          "requires_grant": false,
+          "runtimeRef": "sha256:55b5dd39844126dc994b69d35aaeb2322205d97ef006dc99767c560a32d9341f",
+          "sensors": [],
+          "title": "history",
+          "triggers": [],
+          "uri": "proc://cotutorial/tutorial/verify/v1"
+        },
+        {
+          "actions": [],
+          "actor": "machine",
+          "depends_on": [
+            "history"
+          ],
+          "description": "URI2Flow operation merge-latency",
+          "id": "merge-latency",
+          "inputs_urn": "urn:cotutorial:evidence:v1",
+          "kind": "read",
+          "logic_urn": "urn:cotutorial:atlas:merge-latency:logic:v1",
+          "outputs_urn": "urn:cotutorial:evidence:v1",
+          "requires_grant": false,
+          "runtimeRef": "sha256:e2a4665238ec4d5fcaa87aca56ba5821d8a211883105017899d8d894f08b41f9",
+          "sensors": [],
+          "title": "merge-latency",
+          "triggers": [],
+          "uri": "proc://cotutorial/tutorial/verify/v1"
+        },
+        {
+          "actions": [],
+          "actor": "machine",
+          "depends_on": [
+            "merge-latency"
+          ],
+          "description": "URI2Flow operation queue-alerts",
+          "id": "queue-alerts",
+          "inputs_urn": "urn:cotutorial:evidence:v1",
+          "kind": "read",
+          "logic_urn": "urn:cotutorial:atlas:queue-alerts:logic:v1",
+          "outputs_urn": "urn:cotutorial:evidence:v1",
+          "requires_grant": false,
+          "runtimeRef": "sha256:2c5c4e891e22059261becfde0d1bd90f67b9fad2e40e786c982c4f44d5914279",
+          "sensors": [],
+          "title": "queue-alerts",
+          "triggers": [],
+          "uri": "proc://cotutorial/tutorial/verify/v1"
+        },
+        {
+          "actions": [],
+          "actor": "machine",
+          "depends_on": [
+            "queue-alerts"
+          ],
+          "description": "URI2Flow operation result-gaps",
+          "id": "result-gaps",
+          "inputs_urn": "urn:cotutorial:evidence:v1",
+          "kind": "read",
+          "logic_urn": "urn:cotutorial:atlas:result-gaps:logic:v1",
+          "outputs_urn": "urn:cotutorial:evidence:v1",
+          "requires_grant": false,
+          "runtimeRef": "sha256:02c5e48c8f3f479597409fa164555be6cf9fdb726bbd1494dbe39341c43c1c2b",
+          "sensors": [],
+          "title": "result-gaps",
+          "triggers": [],
+          "uri": "proc://cotutorial/tutorial/verify/v1"
+        }
+      ],
+      "summary": "Read-only import of URI2Flow IO contract 'metrics' v1.0.0",
+      "title": "metrics"
+    }
+  },
+  "export": {
+    "deployment_status": "NOT_DEPLOYED",
+    "executed_on_export": false,
+    "export_sha256": "1804773e7ec7d499045712631f4eaee5309eca41e82192fa550efc1be8adb5af",
+    "operations": [
+      {
+        "id": "integrity",
+        "inputs": [
+          "evidence"
+        ],
+        "inputs_urn": "urn:cotutorial:evidence:v1",
+        "logic_urn": "urn:cotutorial:atlas:integrity:logic:v1",
+        "outputs": [
+          "evidence"
+        ],
+        "outputs_urn": "urn:cotutorial:evidence:v1",
+        "runtimeRef": "sha256:54f59e94080050119da8627efddf0a28bf1ac62a62fb24c4a8c4d9d956c8f8dc",
+        "uri": "proc://cotutorial/tutorial/verify/v1"
+      },
+      {
+        "id": "inventory",
+        "inputs": [
+          "evidence"
+        ],
+        "inputs_urn": "urn:cotutorial:evidence:v1",
+        "logic_urn": "urn:cotutorial:atlas:inventory:logic:v1",
+        "outputs": [
+          "evidence"
+        ],
+        "outputs_urn": "urn:cotutorial:evidence:v1",
+        "runtimeRef": "sha256:15d4a8223ce59c872bf81dd1ae0a187cd1b39c27ed6c00daff116928e4cccd7f",
+        "uri": "proc://cotutorial/tutorial/verify/v1"
+      },
+      {
+        "id": "history",
+        "inputs": [
+          "evidence"
+        ],
+        "inputs_urn": "urn:cotutorial:evidence:v1",
+        "logic_urn": "urn:cotutorial:atlas:history:logic:v1",
+        "outputs": [
+          "evidence"
+        ],
+        "outputs_urn": "urn:cotutorial:evidence:v1",
+        "runtimeRef": "sha256:55b5dd39844126dc994b69d35aaeb2322205d97ef006dc99767c560a32d9341f",
+        "uri": "proc://cotutorial/tutorial/verify/v1"
+      },
+      {
+        "id": "merge-latency",
+        "inputs": [
+          "evidence"
+        ],
+        "inputs_urn": "urn:cotutorial:evidence:v1",
+        "logic_urn": "urn:cotutorial:atlas:merge-latency:logic:v1",
+        "outputs": [
+          "evidence"
+        ],
+        "outputs_urn": "urn:cotutorial:evidence:v1",
+        "runtimeRef": "sha256:e2a4665238ec4d5fcaa87aca56ba5821d8a211883105017899d8d894f08b41f9",
+        "uri": "proc://cotutorial/tutorial/verify/v1"
+      },
+      {
+        "id": "queue-alerts",
+        "inputs": [
+          "evidence"
+        ],
+        "inputs_urn": "urn:cotutorial:evidence:v1",
+        "logic_urn": "urn:cotutorial:atlas:queue-alerts:logic:v1",
+        "outputs": [
+          "evidence"
+        ],
+        "outputs_urn": "urn:cotutorial:evidence:v1",
+        "runtimeRef": "sha256:2c5c4e891e22059261becfde0d1bd90f67b9fad2e40e786c982c4f44d5914279",
+        "uri": "proc://cotutorial/tutorial/verify/v1"
+      },
+      {
+        "id": "result-gaps",
+        "inputs": [
+          "evidence"
+        ],
+        "inputs_urn": "urn:cotutorial:evidence:v1",
+        "logic_urn": "urn:cotutorial:atlas:result-gaps:logic:v1",
+        "outputs": [
+          "evidence"
+        ],
+        "outputs_urn": "urn:cotutorial:evidence:v1",
+        "runtimeRef": "sha256:02c5e48c8f3f479597409fa164555be6cf9fdb726bbd1494dbe39341c43c1c2b",
+        "uri": "proc://cotutorial/tutorial/verify/v1"
+      }
+    ],
+    "schema": "tellmesh.uri2flow.io-contract/v1",
+    "source": "metrics",
+    "status": "VALIDATED_DRAFT",
+    "version": "1.0.0"
+  },
+  "gate": "evidence-required",
+  "operations": [
+    {
+      "depends_on": [],
+      "id": "integrity",
+      "inputs": [
+        "evidence"
+      ],
+      "inputs_urn": "urn:cotutorial:evidence:v1",
+      "logic_urn": "urn:cotutorial:atlas:integrity:logic:v1",
+      "outputs": [
+        "evidence"
+      ],
+      "outputs_urn": "urn:cotutorial:evidence:v1",
+      "runtimeRef": "sha256:54f59e94080050119da8627efddf0a28bf1ac62a62fb24c4a8c4d9d956c8f8dc",
+      "uri": "proc://cotutorial/tutorial/verify/v1"
+    },
+    {
+      "depends_on": [
+        "integrity"
+      ],
+      "id": "inventory",
+      "inputs": [
+        "evidence"
+      ],
+      "inputs_urn": "urn:cotutorial:evidence:v1",
+      "logic_urn": "urn:cotutorial:atlas:inventory:logic:v1",
+      "outputs": [
+        "evidence"
+      ],
+      "outputs_urn": "urn:cotutorial:evidence:v1",
+      "runtimeRef": "sha256:15d4a8223ce59c872bf81dd1ae0a187cd1b39c27ed6c00daff116928e4cccd7f",
+      "uri": "proc://cotutorial/tutorial/verify/v1"
+    },
+    {
+      "depends_on": [
+        "inventory"
+      ],
+      "id": "history",
+      "inputs": [
+        "evidence"
+      ],
+      "inputs_urn": "urn:cotutorial:evidence:v1",
+      "logic_urn": "urn:cotutorial:atlas:history:logic:v1",
+      "outputs": [
+        "evidence"
+      ],
+      "outputs_urn": "urn:cotutorial:evidence:v1",
+      "runtimeRef": "sha256:55b5dd39844126dc994b69d35aaeb2322205d97ef006dc99767c560a32d9341f",
+      "uri": "proc://cotutorial/tutorial/verify/v1"
+    },
+    {
+      "depends_on": [
+        "history"
+      ],
+      "id": "merge-latency",
+      "inputs": [
+        "evidence"
+      ],
+      "inputs_urn": "urn:cotutorial:evidence:v1",
+      "logic_urn": "urn:cotutorial:atlas:merge-latency:logic:v1",
+      "outputs": [
+        "evidence"
+      ],
+      "outputs_urn": "urn:cotutorial:evidence:v1",
+      "runtimeRef": "sha256:e2a4665238ec4d5fcaa87aca56ba5821d8a211883105017899d8d894f08b41f9",
+      "uri": "proc://cotutorial/tutorial/verify/v1"
+    },
+    {
+      "depends_on": [
+        "merge-latency"
+      ],
+      "id": "queue-alerts",
+      "inputs": [
+        "evidence"
+      ],
+      "inputs_urn": "urn:cotutorial:evidence:v1",
+      "logic_urn": "urn:cotutorial:atlas:queue-alerts:logic:v1",
+      "outputs": [
+        "evidence"
+      ],
+      "outputs_urn": "urn:cotutorial:evidence:v1",
+      "runtimeRef": "sha256:2c5c4e891e22059261becfde0d1bd90f67b9fad2e40e786c982c4f44d5914279",
+      "uri": "proc://cotutorial/tutorial/verify/v1"
+    },
+    {
+      "depends_on": [
+        "queue-alerts"
+      ],
+      "id": "result-gaps",
+      "inputs": [
+        "evidence"
+      ],
+      "inputs_urn": "urn:cotutorial:evidence:v1",
+      "logic_urn": "urn:cotutorial:atlas:result-gaps:logic:v1",
+      "outputs": [
+        "evidence"
+      ],
+      "outputs_urn": "urn:cotutorial:evidence:v1",
+      "runtimeRef": "sha256:02c5e48c8f3f479597409fa164555be6cf9fdb726bbd1494dbe39341c43c1c2b",
+      "uri": "proc://cotutorial/tutorial/verify/v1"
+    }
+  ],
+  "production": "HOLD"
+}
