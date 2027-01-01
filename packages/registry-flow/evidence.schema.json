@@ -7,6 +7,41 @@
   "properties":{
     "schema":{"type":"string","minLength":1},
     "revision":{"type":"string","pattern":"^[a-f0-9]{40}([a-f0-9]{24})?$"},
-    "correlation":{"type":"string","pattern":"^[a-zA-Z0-9._-]{1,100}$"}
+    "correlation":{"type":"string","pattern":"^[a-zA-Z0-9._-]{1,100}$"},
+    "test_run":{"$ref":"#/$defs/testRun"}
+  },
+  "$defs":{
+    "pin":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "testRun":{
+      "description":"The test_run member of a local qualification receipt. The enclosing receipt owns UTC times, process exit and acceptance boundaries.",
+      "type":"object",
+      "additionalProperties":false,
+      "required":["commit","source_state","python","inputs_sha256","counts","outcome"],
+      "properties":{
+        "commit":{"type":["string","null"],"pattern":"^[a-f0-9]{40}([a-f0-9]{24})?$"},
+        "source_state":{"enum":["clean","modified","changed","unknown"]},
+        "python":{"type":"string","pattern":"^[0-9]+[.][0-9]+[.][0-9]+[a-z0-9]*$"},
+        "inputs_sha256":{
+          "type":"object","additionalProperties":false,"required":["checksums"],
+          "properties":{
+            "checksums":{"$ref":"#/$defs/pin"},
+            "archive":{"anyOf":[{"$ref":"#/$defs/pin"},{"type":"null"}]}
+          }
+        },
+        "counts":{
+          "type":["object","null"],
+          "required":["run","failures","errors","skipped","expected_failures","unexpected_successes"],
+          "propertyNames":{"enum":["run","failures","errors","skipped","expected_failures","unexpected_successes"]},
+          "additionalProperties":{"type":"integer","minimum":0}
+        },
+        "outcome":{"enum":["PASS","UNBOUND","FAILED","INTERRUPTED","INCOMPLETE"]}
+      },
+      "if":{"properties":{"outcome":{"const":"PASS"}}},
+      "then":{"properties":{
+        "commit":{"type":"string"},"source_state":{"const":"clean"},
+        "inputs_sha256":{"properties":{"archive":{"type":"string"}}},
+        "counts":{"type":"object","properties":{"run":{"minimum":1}},"additionalProperties":{"const":0}}
+      }}
+    }
   }
 }

@@ -1,0 +1,34 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-010",
+  "summary": "Bind Registry and Flow test receipts to the source and observed run",
+  "workstream": "application",
+  "classification": {
+    "kind": "SERVICE",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-010/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "packages/registry-flow/README.md",
+    "packages/registry-flow/SHA256SUMS",
+    "packages/registry-flow/adoption.json",
+    "packages/registry-flow/delivery.py",
+    "packages/registry-flow/docs/inventory.md",
+    "packages/registry-flow/docs/metrics.md",
+    "packages/registry-flow/docs/pull-request.md",
+    "packages/registry-flow/docs/tickets.md",
+    "packages/registry-flow/evidence.schema.json",
+    "packages/registry-flow/start.sh",
+    "packages/registry-flow/test_delivery.py"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null
+}

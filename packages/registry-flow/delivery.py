@@ -1,6 +1,6 @@
 """Local evidence packaging only. A successful process never implies acceptance."""
 from datetime import datetime, timezone
-import os, json, re, sys, uuid, zipfile
+import os, json, re, subprocess, sys, unittest, uuid, zipfile
 from pathlib import Path
 from compose import sha, read, check, catalog, plan
 from choose import bounded, select
@@ -15,7 +15,83 @@ def instant(t):
 def encode(obj):
     return (json.dumps(obj,sort_keys=True,allow_nan=False)+'\n').encode()
 
-def deliver(args,root,mode='select',exit_code=0):
+def source_snapshot():
+    """Keep only the commit and state. Git errors and filenames stay local."""
+    def git(*args):
+        return subprocess.check_output(
+            ['git', '--no-optional-locks', *args], stderr=subprocess.DEVNULL, timeout=10,
+        ).strip()
+
+    try:
+        # A standalone unpacking inside another checkout has no source binding.
+        git('ls-files', '--error-unmatch', '--', 'SHA256SUMS')
+        commit = git('rev-parse', '--verify', 'HEAD').decode('ascii')
+        if re.fullmatch('[a-f0-9]{40}([a-f0-9]{24})?', commit):
+            dirty = git('status', '--porcelain=v1', '--untracked-files=normal')
+            return commit, 'modified' if dirty else 'clean'
+    except (OSError, UnicodeError, subprocess.SubprocessError):
+        pass
+    return None, 'unknown'
+
+
+def input_digests(args):
+    inputs = {'checksums': sha(Path('SHA256SUMS').read_bytes())}
+    if '--archive' in args:
+        try:
+            inputs['archive'] = sha(Path(args[args.index('--archive') + 1]).read_bytes())
+        except (IndexError, OSError):
+            inputs['archive'] = None
+    return inputs
+
+
+def compose_inputs(mode, args):
+    if mode == 'native':
+        subprocess.run([sys.executable, '-B', '-m', 'wellmanifest_registry.cli',
+                        'check', 'steps.registry.policy'], stdout=sys.stderr, check=True)
+        subprocess.run([sys.executable, '-B', 'compose.py', *args], check=True)
+    else:
+        check(mode == 'replay', 'qualification mode')
+        subprocess.run([sys.executable, '-EBs', 'compose.py'], check=True)
+
+
+def qualify(mode, args):
+    """Observe the existing suite directly. Do not infer counts from its exit code."""
+    commit, state = source_snapshot()
+    inputs = input_digests(args)
+    counts = None
+    try:
+        compose_inputs(mode, args)
+        suite = unittest.defaultTestLoader.loadTestsFromNames(['test_flow', 'test_delivery', 'test_atlas'])
+        result = unittest.TextTestRunner(verbosity=2).run(suite)
+        counts = dict(run=result.testsRun, failures=len(result.failures), errors=len(result.errors),
+                      skipped=len(result.skipped), expected_failures=len(result.expectedFailures),
+                      unexpected_successes=len(result.unexpectedSuccesses))
+        code = 0 if result.wasSuccessful() else 1
+        if not result.testsRun and not code:
+            code = 5
+    except KeyboardInterrupt:
+        code = 130
+    except subprocess.CalledProcessError as error:
+        code = error.returncode if error.returncode > 0 else 128 - error.returncode
+
+    if (commit, state) != source_snapshot() or inputs != input_digests(args):
+        state = 'changed'
+    if code in (130, 143):
+        outcome = 'INTERRUPTED'
+    elif code:
+        outcome = 'FAILED'
+    elif state != 'clean' or not all(inputs.values()):
+        outcome = 'UNBOUND'
+    elif counts['skipped'] or counts['expected_failures']:
+        outcome = 'INCOMPLETE'
+    else:
+        outcome = 'PASS'
+    run = dict(commit=commit, source_state=state, python=sys.version.split()[0],
+               inputs_sha256=inputs, counts=counts, outcome=outcome)
+    return code, run
+
+
+def deliver(args,root,mode='select',exit_code=0,*,test_run=None):
     root.mkdir(exist_ok=True,parents=True)
     run=uuid.uuid4().hex
     receipt=dict(schema='cotutorial.local-receipt/v1',run_id=run,started_at=os.environ.get("CF_LOCAL_START",now()),
@@ -24,6 +100,8 @@ def deliver(args,root,mode='select',exit_code=0):
         evidence_boundary='local read-only diagnostic only',source_kind='UNKNOWN',
         correlation=None,event_at=None,observed_at=None,rule=None,selected=False,
         diagnostic_executed=False,diagnostic_exit=None,partial=True,gaps=[])
+    if test_run is not None:
+        receipt['test_run']=test_run
     result={}
     gap='INVALID_CONTEXT'
     try:
@@ -114,6 +192,13 @@ def deliver(args,root,mode='select',exit_code=0):
     return dict(receipt,return_zip=str(dest),zip_sha256=sha(dest.read_bytes()))
 
 if __name__=='__main__':
-    out=deliver(sys.argv[3:],Path('output/returns'),sys.argv[1],int(sys.argv[2]))
+    if sys.argv[1]=='qualify':
+        mode,args=sys.argv[2],sys.argv[3:]
+        code,run=qualify(mode,args)
+        if mode=='native' and args[1:2]==['--contract']:
+            mode='contract'
+        out=deliver([],Path('output/returns'),mode,code,test_run=run)
+    else:
+        out=deliver(sys.argv[3:],Path('output/returns'),sys.argv[1],int(sys.argv[2]))
     print(json.dumps(out,sort_keys=True))
     sys.exit(out['exit_code'])

@@ -2,7 +2,7 @@
 
 Use this reference in an existing ticket. Supply its canonical repository, issue URL and immutable node ID separately. Missing identity means HOLD.
 
-- Manifest adoption.json 0.4 SHA-256 9a6a88050e6e9ed10603019d7c75a7403f40dbef57a88d14a43e6490f7c0bd50
+- Manifest adoption.json 0.4 SHA-256 c94e022c5c633848faea2207929c886370889edfb8293107c8d3301fb44d8883
 - Flow urn:cotutorial:flow:inventory at flows/inventory.json SHA-256 21ce49e1863d6820adc176ccfbfa90034130ab576b49ca25f6ed9c9032b842ac
 - Projection cotutorial.artifacts/registry/v1 SHA-256 d4334cdca1fa93eb8efbced0875462e8f91dc08fb237c067abb85f4144189481
 - URI contract tellmesh.uri2flow.io-contract/v1 export SHA-256 9c5d4cc9b6321aa69896f91863d63cdc689d04bdee30cb2f62b745bf922da453

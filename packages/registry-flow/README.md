@@ -66,6 +66,33 @@ Repeat delivery IDs are rejected by an exclusive marker within the same trusted 
 
 Review [gaps](GAPS.md), [research](RESEARCH.md), [resources](RESOURCES.md) and [environment](OS.md). After reviewed edits regenerate cards with python3 -B refresh_cards.py before refreshing the manifest.
 
+## Reading the qualification receipt
+
+The existing receipt already records `started_at` and `ended_at` in UTC,
+`exit_code`, the adoption manifest digest and the output digest. The
+qualification modes of `bash start.sh` now include `test_run` in the same
+`receipt.json`. Selection and Atlas diagnostics do not run the suite.
+
+The new fields identify the Git commit, source state, Python version, digest
+of the checked `SHA256SUMS` list and, when provided, the archive digest.
+The runner counts the actual executions, failures, errors, skips, expected
+failures and unexpected successes. Counts are null if composition failed or
+the runner was interrupted before returning a result. The record contains
+no machine name, checkout path, archive path or test output. See
+[`$defs.testRun`](evidence.schema.json) for the nested object.
+
+| Test outcome | Interpretation |
+| --- | --- |
+| `PASS` | Tests ran without skips or failures on the same clean Git revision and inputs at both observations. |
+| `UNBOUND` | The checkout was modified, Git identity was unavailable, or the observations differed. |
+| `INCOMPLETE` | The suite skipped tests or reported expected failures. |
+| `FAILED` | Composition or tests failed, or the runner found no tests. |
+| `INTERRUPTED` | The runner observed an interruption. A hard kill can leave no ZIP. |
+
+Use the ZIP for this run ID only. A missing receipt is missing evidence.
+An exit code of zero can accompany an unbound or incomplete run. The local
+test outcome never grants acceptance or changes the production hold.
+
 ## 0.4 historical Atlas comparison
 
 See [native evidence](NATIVE.md), [aggregate example](sample/atlas-redacted.json), [aggregate contract](readback.schema.json) and [receipt contract](event.schema.json). This mode reads only two JSON members and an independently pinned external inventory. Use absolute paths. Obtain the manifest SHA from the trusted release notice. The archive SHA must come independently from its owner. The inventory is expected.json from the approved r6.108 tools/ticket-reconciliation-0.2 package.
