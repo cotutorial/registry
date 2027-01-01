@@ -1,0 +1,46 @@
+{
+  "inventory": {
+    "node_count": 7,
+    "edge_count": 6,
+    "graph_digest": "sha256:5ee2c7e559c7ac328d21306f3c5bac08cd17f98b6c27d4ffe02124b8e56f7346",
+    "plan_hash": "bd2edb023bfe7bf7e8d3bb624e4b00dc54e79823c539530452aea9f077a964c4",
+    "metadata_only": true,
+    "execution_allowed": false,
+    "executed": false,
+    "acceptance_granted": false,
+    "production_gate": "HOLD"
+  },
+  "metrics": {
+    "node_count": 6,
+    "edge_count": 5,
+    "graph_digest": "sha256:17c707bf6a353951fee04b31a1b56172b80cd350f989ed22ff3f35f4d20b0853",
+    "plan_hash": "d81ca85aa9fddf6ffaa417d0985c206174f55e78fbbc0a854d424752656db20c",
+    "metadata_only": true,
+    "execution_allowed": false,
+    "executed": false,
+    "acceptance_granted": false,
+    "production_gate": "HOLD"
+  },
+  "pull-request": {
+    "node_count": 6,
+    "edge_count": 5,
+    "graph_digest": "sha256:8d9a9c428bde2c985d9a8fa27fd5f2a7a263b12aa6d8ae076d3abba5835194ec",
+    "plan_hash": "b73837cc02f622130e08b9fab1d1b97d0ad440b34222a8a0e1236773f5b4286e",
+    "metadata_only": true,
+    "execution_allowed": false,
+    "executed": false,
+    "acceptance_granted": false,
+    "production_gate": "HOLD"
+  },
+  "tickets": {
+    "node_count": 5,
+    "edge_count": 4,
+    "graph_digest": "sha256:0eaf7bbd842c55004d83de88aef026bbcf3fa0d946b1b3dfcebde1fd795483eb",
+    "plan_hash": "314df6e269544a0c7b13a75ea86495491eeacdee6ef515a829fb1a968595ea7e",
+    "metadata_only": true,
+    "execution_allowed": false,
+    "executed": false,
+    "acceptance_granted": false,
+    "production_gate": "HOLD"
+  }
+}
