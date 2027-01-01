@@ -1,0 +1,71 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-007",
+  "summary": "Run the Registry and Flow tests in CI",
+  "workstream": "infrastructure",
+  "classification": {
+    "kind": "SERVICE",
+    "priority": "P2",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-007/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    ".github/workflows/tests.yml"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "347a85fb5f2b2a64462ff4082d325a0a358e2c30",
+    "targetBranch": "main",
+    "outcome": "Every pull request runs the checksums and tests of packages/registry-flow.",
+    "nonGoals": [
+      "Change the module or add a required check."
+    ],
+    "complexity": "S",
+    "estimatedMinutes": 15,
+    "budgets": {
+      "maxImplementationFiles": 3,
+      "maxAffectedComponents": 1,
+      "maxPublicInterfaceChanges": 0,
+      "maxRuntimeDependencies": 0
+    },
+    "architecture": {
+      "status": "accepted",
+      "decision": "Add one read-only workflow with pinned actions.",
+      "components": [
+        {
+          "name": "infrastructure",
+          "paths": [
+            ".github/workflows/tests.yml"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      },
+      "rollback": "Revert the commit."
+    },
+    "runtimeDependencies": [],
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "cd packages/registry-flow && sha256sum -c --quiet SHA256SUMS && bash start.sh"
+        ],
+        "evidence": "Checked on a copy with a changed file and on a copy with failing tests."
+      }
+    ]
+  }
+}
