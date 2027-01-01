@@ -1,0 +1,99 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-004",
+  "summary": "Add Registry and Flow documentation",
+  "workstream": "application",
+  "classification": {
+    "kind": "FEATURE",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-004/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "packages/registry-flow/CHECKPOINTS",
+    "packages/registry-flow/GAPS.md",
+    "packages/registry-flow/NATIVE.md",
+    "packages/registry-flow/OS.md",
+    "packages/registry-flow/README.md",
+    "packages/registry-flow/RESEARCH.md",
+    "packages/registry-flow/RESOURCES.md",
+    "packages/registry-flow/docs/adoption.md",
+    "packages/registry-flow/docs/baseline.json",
+    "packages/registry-flow/docs/debian-pins.txt",
+    "packages/registry-flow/docs/inventory.md",
+    "packages/registry-flow/docs/metrics.md",
+    "packages/registry-flow/docs/native.json",
+    "packages/registry-flow/docs/pull-request.md",
+    "packages/registry-flow/docs/tickets.md"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "097021a6cdd2cbbe491778692685851067126cbe",
+    "targetBranch": "main",
+    "outcome": "The documentation of Registry & Flow 0.4 are in packages/registry-flow with their original bytes.",
+    "nonGoals": [
+      "Change the module, run a flow against a live system or grant any authority."
+    ],
+    "complexity": "L",
+    "estimatedMinutes": 30,
+    "budgets": {
+      "maxImplementationFiles": 15,
+      "maxAffectedComponents": 1,
+      "maxPublicInterfaceChanges": 0,
+      "maxRuntimeDependencies": 0
+    },
+    "architecture": {
+      "status": "accepted",
+      "decision": "Import the module documentation as one slice. The files stay unchanged, so SHA256SUMS still proves their origin.",
+      "components": [
+        {
+          "name": "application",
+          "paths": [
+            "packages/registry-flow/CHECKPOINTS",
+            "packages/registry-flow/GAPS.md",
+            "packages/registry-flow/NATIVE.md",
+            "packages/registry-flow/OS.md",
+            "packages/registry-flow/README.md",
+            "packages/registry-flow/RESEARCH.md",
+            "packages/registry-flow/RESOURCES.md",
+            "packages/registry-flow/docs/adoption.md",
+            "packages/registry-flow/docs/baseline.json",
+            "packages/registry-flow/docs/debian-pins.txt",
+            "packages/registry-flow/docs/inventory.md",
+            "packages/registry-flow/docs/metrics.md",
+            "packages/registry-flow/docs/native.json",
+            "packages/registry-flow/docs/pull-request.md",
+            "packages/registry-flow/docs/tickets.md"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      },
+      "rollback": "Revert the import commit. Nothing uses the module yet."
+    },
+    "runtimeDependencies": [],
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "cd packages/registry-flow && git ls-files . | xargs sha256sum"
+        ],
+        "evidence": "The sum of every imported file in this slice was compared with SHA256SUMS of the source package. The module tests run in the last slice."
+      }
+    ]
+  }
+}

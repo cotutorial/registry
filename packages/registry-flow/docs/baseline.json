@@ -1,0 +1,29 @@
+{
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "kernel": "6.18.64",
+  "arch": "x86_64",
+  "python": "3.12.16",
+  "cpu_affinity_count": 9,
+  "cpu_max": "UNKNOWN",
+  "memory_max": "UNKNOWN",
+  "tools": {
+    "bash": "GNU bash, version 5.2.37(1)-release (x86_64-pc-linux-gnu)",
+    "sha256sum": "sha256sum (GNU coreutils) 9.7",
+    "git": "git version 2.56.1",
+    "cargo": "NOT_FOUND",
+    "rustc": "NOT_FOUND",
+    "docker": "NOT_FOUND"
+  },
+  "wall_seconds": [
+    0.3431,
+    0.2688,
+    0.3008,
+    0.2632,
+    0.3108
+  ],
+  "median_seconds": 0.3008,
+  "max_child_rss_kib": 23956,
+  "total_child_cpu_seconds": 1.4866,
+  "output_bytes": 59027,
+  "projected_bytes": 55918
+}
