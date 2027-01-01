@@ -1,0 +1,1 @@
+{"revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "correlation": "sample-1", "schema": "atlas.metrics-input/v1", "source": "FIXTURE", "runs": [{"heartbeat": 1, "hard": 1, "held": 0, "transient": 0}]}

@@ -1,0 +1,1 @@
+{"revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "correlation": "sample-1", "schema": "cotutorial.anomaly/v1", "anomaly": "QUEUE_ALERT", "input_sha256": "e9c9831494900c14c4084e79eb2db83a244cd5c735a7433697bcaec10d91818d", "event_at": "2027-01-01T13:00:00Z", "observed_at": "2027-01-01T13:01:00Z", "fixture_as_of": "2027-01-01T13:02:00Z", "delivery_id": "sample-delivery-1"}
