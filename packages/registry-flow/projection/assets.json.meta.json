@@ -1,0 +1,103 @@
+{
+  "artifactSha256": "sha256:d4334cdca1fa93eb8efbced0875462e8f91dc08fb237c067abb85f4144189481",
+  "entryCount": 21,
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "STEPS",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:00106643fea0b5b1ec7ce90c6ca616a7b326176e1708326c4e1e17224d7003e0",
+  "source": "steps.registry.policy",
+  "sourceDigests": [
+    {
+      "path": "library/atlas107-readback/01-inventory.cotutorial.md",
+      "sha256": "sha256:2727a07d8c24daa28754df364bc3543ca4371c7dc6220b8357bad0c4af6cba32"
+    },
+    {
+      "path": "library/atlas107-readback/02-history.cotutorial.md",
+      "sha256": "sha256:d0308deae91e5f29b942c045c379b3fbfdf55b32f381628494171753ff8a1534"
+    },
+    {
+      "path": "library/atlas107-readback/03-context.cotutorial.md",
+      "sha256": "sha256:3ed17c730c2056e2aa950264b2113b26dd2e35299c2e9936933721f8ed052f83"
+    },
+    {
+      "path": "library/atlas107-readback/04-native-local.cotutorial.md",
+      "sha256": "sha256:753bc5ff35b805cd7e40ee85a9b04d8c9a8fa123e0d8b26a39d8c2c6dac39879"
+    },
+    {
+      "path": "library/atlas107-readback/05-review-plan.cotutorial.md",
+      "sha256": "sha256:cdeedf66244fbafb2db7ed3a182a32c3ede20c6b442adb587e4c00257006e348"
+    },
+    {
+      "path": "library/atlas107-readback/06-release-evidence.cotutorial.md",
+      "sha256": "sha256:a0e7ab3d6e1d57a9ee260c68bee78d0f303bb7eade7f9a54660203ecc9324e5d"
+    },
+    {
+      "path": "library/atlas107-readback/probe.py",
+      "sha256": "sha256:e1923a4093728f1ddd51fe7ec4c88288f79b1c96243ac0cf6e44644ef155c639"
+    },
+    {
+      "path": "library/integrity/01-integrity.cotutorial.md",
+      "sha256": "sha256:0899027fe0a8cd2422585e4ae890154e526ce71b0f867d2f4ef77505a204b36e"
+    },
+    {
+      "path": "library/integrity/EVENT-CONTRACT.json",
+      "sha256": "sha256:ffb99fdc85546c97e79a2ea5aafc2d26d465608a1f6ed31a36c2fc0c60bb73ff"
+    },
+    {
+      "path": "library/integrity/delivery_state.py",
+      "sha256": "sha256:6d245ee80a9e428339e3a82c084898d9607d70fcc6d6becafd303460bbb4423e"
+    },
+    {
+      "path": "library/integrity/probe.py",
+      "sha256": "sha256:33e4c4068ab47d18e785e582e9676bd2fa12855d3eb3dfe348e163902348ee14"
+    },
+    {
+      "path": "library/metrics/merge-latency.cotutorial.md",
+      "sha256": "sha256:458e7247d81a70d87f0e07d0a1533cb2a55161ee166aa4b9a731a736f755fd8d"
+    },
+    {
+      "path": "library/metrics/metrics.py",
+      "sha256": "sha256:50aeefa63b37e06902654b32d7bd57020e98109ddcafcdf3a6d6fec76282839c"
+    },
+    {
+      "path": "library/metrics/queue-alerts.cotutorial.md",
+      "sha256": "sha256:ae6badc8de6eed74488ba8f48efbf54b945a3e89a7c8e16944df4074fde1d368"
+    },
+    {
+      "path": "library/metrics/result-gaps.cotutorial.md",
+      "sha256": "sha256:06238244d0c76d9e93d084e113e73168ef1cc7e90ae2da47c3765f589c3c5126"
+    },
+    {
+      "path": "library/pr-diagnosis/pr-evidence.cotutorial.md",
+      "sha256": "sha256:d271951705c45b13fdf85e1a5bc0cd225d85c66c938a6418876734c626686718"
+    },
+    {
+      "path": "library/pr-diagnosis/probe.py",
+      "sha256": "sha256:b3e163e42db29b99753159881a6f975bd4f7887735a798f928bc5e4594ad06cb"
+    },
+    {
+      "path": "library/ticket-reconciliation-0.2/selfcheck.py",
+      "sha256": "sha256:a5e9722b8fe98f95bb49c62de24abafe1803722575722ada78e294cd42dd33e6"
+    },
+    {
+      "path": "library/ticket-reconciliation-0.2/test_reconcile.py",
+      "sha256": "sha256:c78451bd0cce58335484b387a26dc324d2987094296d12018624b7b9887b3c5f"
+    },
+    {
+      "path": "library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md",
+      "sha256": "sha256:873bc65a5f25fe62587e0d972b038eece3e20d8bb8bdceaca25f10bccd850faa"
+    },
+    {
+      "path": "library/urt/pr-evidence.cotutorial.md",
+      "sha256": "sha256:fb717343bfccd72a0be40829a8a266dbb8ff19d9c4c4aef7b1b427ef0ba94290"
+    }
+  ],
+  "sourceFingerprint": "sha256:787570f4d90655939462807dd7de42c7c3cc3b5918f60ca1e872bbe6b0089724",
+  "specSha256": "sha256:c945f30330484a90742e40608c232f943eecbf6034d635b03c10209b131ed64d",
+  "target": "projection/assets.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "cotutorial.artifacts/registry/v1"
+}

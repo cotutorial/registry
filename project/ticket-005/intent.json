@@ -1,0 +1,99 @@
+{
+  "schema": "new-project.intent/v3",
+  "ticket": "ticket-005",
+  "summary": "Add Registry and Flow contracts and flows",
+  "workstream": "application",
+  "classification": {
+    "kind": "FEATURE",
+    "priority": "P1",
+    "origin": "requested"
+  },
+  "allowedPaths": [
+    "project/ticket-005/**",
+    "TODO.md",
+    "project/TICKETS.md",
+    "packages/registry-flow/event.schema.json",
+    "packages/registry-flow/evidence.schema.json",
+    "packages/registry-flow/flows/inventory.json",
+    "packages/registry-flow/flows/metrics.json",
+    "packages/registry-flow/flows/pull-request.json",
+    "packages/registry-flow/flows/tickets.json",
+    "packages/registry-flow/projection/assets.json",
+    "packages/registry-flow/projection/assets.json.meta.json",
+    "packages/registry-flow/readback.schema.json",
+    "packages/registry-flow/routes.json",
+    "packages/registry-flow/rules.json",
+    "packages/registry-flow/sources.json",
+    "packages/registry-flow/steps.json",
+    "packages/registry-flow/steps.registry.policy",
+    "packages/registry-flow/versions"
+  ],
+  "forbiddenPaths": [
+    "project/ticket-*/user-*.md"
+  ],
+  "stacks": [],
+  "dependsOn": [],
+  "conflictsWith": [],
+  "integrationTicket": null,
+  "delivery": {
+    "acceptedBaseSha": "097021a6cdd2cbbe491778692685851067126cbe",
+    "targetBranch": "main",
+    "outcome": "The contracts, flows and source pins of Registry & Flow 0.4 are in packages/registry-flow with their original bytes.",
+    "nonGoals": [
+      "Change the module, run a flow against a live system or grant any authority."
+    ],
+    "complexity": "L",
+    "estimatedMinutes": 30,
+    "budgets": {
+      "maxImplementationFiles": 15,
+      "maxAffectedComponents": 1,
+      "maxPublicInterfaceChanges": 0,
+      "maxRuntimeDependencies": 0
+    },
+    "architecture": {
+      "status": "accepted",
+      "decision": "Import the schemas, routes, rules, step policy and flows as one slice. The files stay unchanged, so SHA256SUMS still proves their origin.",
+      "components": [
+        {
+          "name": "application",
+          "paths": [
+            "packages/registry-flow/event.schema.json",
+            "packages/registry-flow/evidence.schema.json",
+            "packages/registry-flow/flows/inventory.json",
+            "packages/registry-flow/flows/metrics.json",
+            "packages/registry-flow/flows/pull-request.json",
+            "packages/registry-flow/flows/tickets.json",
+            "packages/registry-flow/projection/assets.json",
+            "packages/registry-flow/projection/assets.json.meta.json",
+            "packages/registry-flow/readback.schema.json",
+            "packages/registry-flow/routes.json",
+            "packages/registry-flow/rules.json",
+            "packages/registry-flow/sources.json",
+            "packages/registry-flow/steps.json",
+            "packages/registry-flow/steps.registry.policy",
+            "packages/registry-flow/versions"
+          ]
+        }
+      ],
+      "responsibilityChanges": false,
+      "interfaceChanges": [],
+      "dataChanges": [],
+      "ui": {
+        "impact": "none",
+        "states": [],
+        "evidence": []
+      },
+      "rollback": "Revert the import commit. Nothing uses the module yet."
+    },
+    "runtimeDependencies": [],
+    "validation": [
+      {
+        "criterion": "AC-01",
+        "commands": [
+          "cd packages/registry-flow && git ls-files . | xargs sha256sum"
+        ],
+        "evidence": "The sum of every imported file in this slice was compared with SHA256SUMS of the source package. The module tests run in the last slice."
+      }
+    ]
+  }
+}

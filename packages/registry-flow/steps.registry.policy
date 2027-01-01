@@ -1,0 +1,28 @@
+DOCUMENT TUTORIAL_LIBRARY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Read-only CoTutorial assets"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE RECIPES
+  KIND = "artifact"
+  ADAPTER = "workspace-artifacts@v1"
+  ROOTS = ["library"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION STEPS
+  SCHEMA = "cotutorial.artifacts/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "projection/assets.json"
+  HASHES = ["artifactSha256", "semanticSha256"]
+  TRACK_SOURCES = TRUE
+END
+
+RULE REG-READ-001 TYPE REQUIRED
+WHEN ENTRY.HAS_SECRET_LITERAL = FALSE AND ENTRY.IS_SYMLINK = FALSE
+DO INCLUDE TARGET = STEPS
+
+ASSERT UNIQUE(STEPS, "uri")

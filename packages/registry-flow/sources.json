@@ -1,0 +1,103 @@
+{
+  "library/atlas107-readback/01-inventory.cotutorial.md": [
+    "Atlas-r6.107-full-readback-generator.zip",
+    "atlas107-readback/01-inventory.cotutorial.md",
+    "4c5c36209ac9c089e31ecd24dc2813815d77ffc03f614a35d9e3f111c1de09a0"
+  ],
+  "library/atlas107-readback/02-history.cotutorial.md": [
+    "Atlas-r6.107-full-readback-generator.zip",
+    "atlas107-readback/02-history.cotutorial.md",
+    "4c5c36209ac9c089e31ecd24dc2813815d77ffc03f614a35d9e3f111c1de09a0"
+  ],
+  "library/atlas107-readback/03-context.cotutorial.md": [
+    "Atlas-r6.107-full-readback-generator.zip",
+    "atlas107-readback/03-context.cotutorial.md",
+    "4c5c36209ac9c089e31ecd24dc2813815d77ffc03f614a35d9e3f111c1de09a0"
+  ],
+  "library/atlas107-readback/04-native-local.cotutorial.md": [
+    "Atlas-r6.107-full-readback-generator.zip",
+    "atlas107-readback/04-native-local.cotutorial.md",
+    "4c5c36209ac9c089e31ecd24dc2813815d77ffc03f614a35d9e3f111c1de09a0"
+  ],
+  "library/atlas107-readback/05-review-plan.cotutorial.md": [
+    "Atlas-r6.107-full-readback-generator.zip",
+    "atlas107-readback/05-review-plan.cotutorial.md",
+    "4c5c36209ac9c089e31ecd24dc2813815d77ffc03f614a35d9e3f111c1de09a0"
+  ],
+  "library/atlas107-readback/06-release-evidence.cotutorial.md": [
+    "Atlas-r6.107-full-readback-generator.zip",
+    "atlas107-readback/06-release-evidence.cotutorial.md",
+    "4c5c36209ac9c089e31ecd24dc2813815d77ffc03f614a35d9e3f111c1de09a0"
+  ],
+  "library/atlas107-readback/probe.py": [
+    "Atlas-r6.107-full-readback-generator.zip",
+    "atlas107-readback/probe.py",
+    "4c5c36209ac9c089e31ecd24dc2813815d77ffc03f614a35d9e3f111c1de09a0"
+  ],
+  "library/integrity/01-integrity.cotutorial.md": [
+    "Scope-Ecosystem-Atlas-r6.107-delta-20270101-153637Z.zip",
+    "development/github.com/cotutorial/cotutorial/docs/research/atlas-r695/communication-audit-0.1/01-integrity.cotutorial.md",
+    "97ae32a1b9957e803eba0278933e91a1bb82fed52d04804a30f8ba97d4248c8d"
+  ],
+  "library/integrity/EVENT-CONTRACT.json": [
+    "Scope-Ecosystem-Atlas-r6.107-delta-20270101-153637Z.zip",
+    "development/github.com/cotutorial/cotutorial/docs/research/atlas-r695/communication-audit-0.1/EVENT-CONTRACT.json",
+    "97ae32a1b9957e803eba0278933e91a1bb82fed52d04804a30f8ba97d4248c8d"
+  ],
+  "library/integrity/delivery_state.py": [
+    "Scope-Ecosystem-Atlas-r6.107-delta-20270101-153637Z.zip",
+    "development/github.com/cotutorial/cotutorial/docs/research/atlas-r695/communication-audit-0.1/delivery_state.py",
+    "97ae32a1b9957e803eba0278933e91a1bb82fed52d04804a30f8ba97d4248c8d"
+  ],
+  "library/integrity/probe.py": [
+    "Scope-Ecosystem-Atlas-r6.107-delta-20270101-153637Z.zip",
+    "development/github.com/cotutorial/cotutorial/docs/research/atlas-r695/communication-audit-0.1/probe.py",
+    "97ae32a1b9957e803eba0278933e91a1bb82fed52d04804a30f8ba97d4248c8d"
+  ],
+  "library/metrics/merge-latency.cotutorial.md": [
+    "Atlas-r6.105-CoTutorial-metrics-0.1.zip",
+    "metrics/merge-latency.cotutorial.md",
+    "df6a1be5f3ded1aa3772e7856e6827cbd8d72aec48eef739c720ed9fb69fed8d"
+  ],
+  "library/metrics/metrics.py": [
+    "Atlas-r6.105-CoTutorial-metrics-0.1.zip",
+    "metrics/metrics.py",
+    "df6a1be5f3ded1aa3772e7856e6827cbd8d72aec48eef739c720ed9fb69fed8d"
+  ],
+  "library/metrics/queue-alerts.cotutorial.md": [
+    "Atlas-r6.105-CoTutorial-metrics-0.1.zip",
+    "metrics/queue-alerts.cotutorial.md",
+    "df6a1be5f3ded1aa3772e7856e6827cbd8d72aec48eef739c720ed9fb69fed8d"
+  ],
+  "library/metrics/result-gaps.cotutorial.md": [
+    "Atlas-r6.105-CoTutorial-metrics-0.1.zip",
+    "metrics/result-gaps.cotutorial.md",
+    "df6a1be5f3ded1aa3772e7856e6827cbd8d72aec48eef739c720ed9fb69fed8d"
+  ],
+  "library/pr-diagnosis/pr-evidence.cotutorial.md": [
+    "Atlas-CoTutorial-PR-Diagnosis-0.1.zip",
+    "pr-diagnosis/pr-evidence.cotutorial.md",
+    "4303be3597efe18261e228d585112c975fd6879b2fe880b4b464c66a1d528ed3"
+  ],
+  "library/pr-diagnosis/probe.py": [
+    "Atlas-CoTutorial-PR-Diagnosis-0.1.zip",
+    "pr-diagnosis/probe.py",
+    "4303be3597efe18261e228d585112c975fd6879b2fe880b4b464c66a1d528ed3"
+  ],
+  "library/ticket-reconciliation-0.2/selfcheck.py": [
+    "Atlas-r6.107-CoTutorial-ticket-reconciliation-0.2.zip",
+    "ticket-reconciliation-0.2/selfcheck.py",
+    "9efba2247dff61f8a057d592a3a1a6fe9f51ef953c32e8fb62d07ea6c1c6308a"
+  ],
+  "library/ticket-reconciliation-0.2/test_reconcile.py": [
+    "Atlas-r6.107-CoTutorial-ticket-reconciliation-0.2.zip",
+    "ticket-reconciliation-0.2/test_reconcile.py",
+    "9efba2247dff61f8a057d592a3a1a6fe9f51ef953c32e8fb62d07ea6c1c6308a"
+  ],
+  "library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md": [
+    "Atlas-r6.107-CoTutorial-ticket-reconciliation-0.2.zip",
+    "ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md",
+    "9efba2247dff61f8a057d592a3a1a6fe9f51ef953c32e8fb62d07ea6c1c6308a"
+  ],
+  "library/urt/pr-evidence.cotutorial.md": "https://github.com/uritime/urt/blob/35726286abf2b6c7d608f2fbdd63bc5780cd4a40/packages/urt-artifact-graph/pr-evidence.cotutorial.md"
+}

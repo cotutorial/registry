@@ -1,0 +1,59 @@
+{
+  "id": "inventory",
+  "nodes": [
+    {
+      "depends_on": [],
+      "gate": "evidence-required",
+      "pin": "sha256:54f59e94080050119da8627efddf0a28bf1ac62a62fb24c4a8c4d9d956c8f8dc",
+      "ref": "urn:cotutorial:atlas:integrity"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:integrity"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:15d4a8223ce59c872bf81dd1ae0a187cd1b39c27ed6c00daff116928e4cccd7f",
+      "ref": "urn:cotutorial:atlas:inventory"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:inventory"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:55b5dd39844126dc994b69d35aaeb2322205d97ef006dc99767c560a32d9341f",
+      "ref": "urn:cotutorial:atlas:history"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:history"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:64d98f079e05ebdd334ccf766c6906465e0904033c7039133a17f155cf641d9c",
+      "ref": "urn:cotutorial:atlas:context"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:context"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:38986d533633afbe568f7be0227c08d7556e225390d1426d71b90f60da3640e9",
+      "ref": "urn:cotutorial:atlas:native-local"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:native-local"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:13bdf91d3bbc024612cd280fac99f462fa8e33d6cb00e602619875ef918d66bd",
+      "ref": "urn:cotutorial:atlas:review-plan"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:review-plan"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:7c0dfa7700d3ef02fe25721e9a201be73f21ba366989d9476a2b6ff335161e89",
+      "ref": "urn:cotutorial:atlas:release-evidence"
+    }
+  ]
+}

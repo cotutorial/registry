@@ -1,0 +1,43 @@
+{
+  "id": "tickets",
+  "nodes": [
+    {
+      "depends_on": [],
+      "gate": "evidence-required",
+      "pin": "sha256:54f59e94080050119da8627efddf0a28bf1ac62a62fb24c4a8c4d9d956c8f8dc",
+      "ref": "urn:cotutorial:atlas:integrity"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:integrity"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:15d4a8223ce59c872bf81dd1ae0a187cd1b39c27ed6c00daff116928e4cccd7f",
+      "ref": "urn:cotutorial:atlas:inventory"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:inventory"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:55b5dd39844126dc994b69d35aaeb2322205d97ef006dc99767c560a32d9341f",
+      "ref": "urn:cotutorial:atlas:history"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:history"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:f1c16cb460d8c0a0775d0b3852c1b6618f5a77eeb55fb4181c6959d31618ed4a",
+      "ref": "urn:cotutorial:atlas:ticket-reconciliation"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:ticket-reconciliation"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:02c5e48c8f3f479597409fa164555be6cf9fdb726bbd1494dbe39341c43c1c2b",
+      "ref": "urn:cotutorial:atlas:result-gaps"
+    }
+  ]
+}
