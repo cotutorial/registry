@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"urn:cotutorial:evidence:v1",
+  "description":"Pass-through evidence envelope. Each logic URN denotes the immutable recipe bound by runtimeRef. This envelope describes diagnostic inputs, not executed side effects.",
+  "type":"object",
+  "required":["schema","revision","correlation"],
+  "properties":{
+    "schema":{"type":"string","minLength":1},
+    "revision":{"type":"string","pattern":"^[a-f0-9]{40}([a-f0-9]{24})?$"},
+    "correlation":{"type":"string","pattern":"^[a-zA-Z0-9._-]{1,100}$"}
+  }
+}

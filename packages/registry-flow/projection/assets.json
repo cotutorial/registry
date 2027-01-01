@@ -1,0 +1,245 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:2727a07d8c24daa28754df364bc3543ca4371c7dc6220b8357bad0c4af6cba32",
+      "effects": [
+        "read"
+      ],
+      "id": "library/atlas107-readback/01-inventory.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/atlas107-readback/01-inventory.cotutorial.md",
+      "uri": "artifact://library/atlas107-readback/01-inventory.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:d0308deae91e5f29b942c045c379b3fbfdf55b32f381628494171753ff8a1534",
+      "effects": [
+        "read"
+      ],
+      "id": "library/atlas107-readback/02-history.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/atlas107-readback/02-history.cotutorial.md",
+      "uri": "artifact://library/atlas107-readback/02-history.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:3ed17c730c2056e2aa950264b2113b26dd2e35299c2e9936933721f8ed052f83",
+      "effects": [
+        "read"
+      ],
+      "id": "library/atlas107-readback/03-context.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/atlas107-readback/03-context.cotutorial.md",
+      "uri": "artifact://library/atlas107-readback/03-context.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:753bc5ff35b805cd7e40ee85a9b04d8c9a8fa123e0d8b26a39d8c2c6dac39879",
+      "effects": [
+        "read"
+      ],
+      "id": "library/atlas107-readback/04-native-local.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/atlas107-readback/04-native-local.cotutorial.md",
+      "uri": "artifact://library/atlas107-readback/04-native-local.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:cdeedf66244fbafb2db7ed3a182a32c3ede20c6b442adb587e4c00257006e348",
+      "effects": [
+        "read"
+      ],
+      "id": "library/atlas107-readback/05-review-plan.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/atlas107-readback/05-review-plan.cotutorial.md",
+      "uri": "artifact://library/atlas107-readback/05-review-plan.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:a0e7ab3d6e1d57a9ee260c68bee78d0f303bb7eade7f9a54660203ecc9324e5d",
+      "effects": [
+        "read"
+      ],
+      "id": "library/atlas107-readback/06-release-evidence.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/atlas107-readback/06-release-evidence.cotutorial.md",
+      "uri": "artifact://library/atlas107-readback/06-release-evidence.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:e1923a4093728f1ddd51fe7ec4c88288f79b1c96243ac0cf6e44644ef155c639",
+      "effects": [
+        "read"
+      ],
+      "id": "library/atlas107-readback/probe.py",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/atlas107-readback/probe.py",
+      "uri": "artifact://library/atlas107-readback/probe.py"
+    },
+    {
+      "content_sha256": "sha256:0899027fe0a8cd2422585e4ae890154e526ce71b0f867d2f4ef77505a204b36e",
+      "effects": [
+        "read"
+      ],
+      "id": "library/integrity/01-integrity.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/integrity/01-integrity.cotutorial.md",
+      "uri": "artifact://library/integrity/01-integrity.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:ffb99fdc85546c97e79a2ea5aafc2d26d465608a1f6ed31a36c2fc0c60bb73ff",
+      "effects": [
+        "read"
+      ],
+      "id": "library/integrity/EVENT-CONTRACT.json",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/integrity/EVENT-CONTRACT.json",
+      "uri": "artifact://library/integrity/EVENT-CONTRACT.json"
+    },
+    {
+      "content_sha256": "sha256:6d245ee80a9e428339e3a82c084898d9607d70fcc6d6becafd303460bbb4423e",
+      "effects": [
+        "read"
+      ],
+      "id": "library/integrity/delivery_state.py",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/integrity/delivery_state.py",
+      "uri": "artifact://library/integrity/delivery_state.py"
+    },
+    {
+      "content_sha256": "sha256:33e4c4068ab47d18e785e582e9676bd2fa12855d3eb3dfe348e163902348ee14",
+      "effects": [
+        "read"
+      ],
+      "id": "library/integrity/probe.py",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/integrity/probe.py",
+      "uri": "artifact://library/integrity/probe.py"
+    },
+    {
+      "content_sha256": "sha256:458e7247d81a70d87f0e07d0a1533cb2a55161ee166aa4b9a731a736f755fd8d",
+      "effects": [
+        "read"
+      ],
+      "id": "library/metrics/merge-latency.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/metrics/merge-latency.cotutorial.md",
+      "uri": "artifact://library/metrics/merge-latency.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:50aeefa63b37e06902654b32d7bd57020e98109ddcafcdf3a6d6fec76282839c",
+      "effects": [
+        "read"
+      ],
+      "id": "library/metrics/metrics.py",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/metrics/metrics.py",
+      "uri": "artifact://library/metrics/metrics.py"
+    },
+    {
+      "content_sha256": "sha256:ae6badc8de6eed74488ba8f48efbf54b945a3e89a7c8e16944df4074fde1d368",
+      "effects": [
+        "read"
+      ],
+      "id": "library/metrics/queue-alerts.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/metrics/queue-alerts.cotutorial.md",
+      "uri": "artifact://library/metrics/queue-alerts.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:06238244d0c76d9e93d084e113e73168ef1cc7e90ae2da47c3765f589c3c5126",
+      "effects": [
+        "read"
+      ],
+      "id": "library/metrics/result-gaps.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/metrics/result-gaps.cotutorial.md",
+      "uri": "artifact://library/metrics/result-gaps.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:d271951705c45b13fdf85e1a5bc0cd225d85c66c938a6418876734c626686718",
+      "effects": [
+        "read"
+      ],
+      "id": "library/pr-diagnosis/pr-evidence.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/pr-diagnosis/pr-evidence.cotutorial.md",
+      "uri": "artifact://library/pr-diagnosis/pr-evidence.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:b3e163e42db29b99753159881a6f975bd4f7887735a798f928bc5e4594ad06cb",
+      "effects": [
+        "read"
+      ],
+      "id": "library/pr-diagnosis/probe.py",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/pr-diagnosis/probe.py",
+      "uri": "artifact://library/pr-diagnosis/probe.py"
+    },
+    {
+      "content_sha256": "sha256:a5e9722b8fe98f95bb49c62de24abafe1803722575722ada78e294cd42dd33e6",
+      "effects": [
+        "read"
+      ],
+      "id": "library/ticket-reconciliation-0.2/selfcheck.py",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/ticket-reconciliation-0.2/selfcheck.py",
+      "uri": "artifact://library/ticket-reconciliation-0.2/selfcheck.py"
+    },
+    {
+      "content_sha256": "sha256:c78451bd0cce58335484b387a26dc324d2987094296d12018624b7b9887b3c5f",
+      "effects": [
+        "read"
+      ],
+      "id": "library/ticket-reconciliation-0.2/test_reconcile.py",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/ticket-reconciliation-0.2/test_reconcile.py",
+      "uri": "artifact://library/ticket-reconciliation-0.2/test_reconcile.py"
+    },
+    {
+      "content_sha256": "sha256:873bc65a5f25fe62587e0d972b038eece3e20d8bb8bdceaca25f10bccd850faa",
+      "effects": [
+        "read"
+      ],
+      "id": "library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md",
+      "uri": "artifact://library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md"
+    },
+    {
+      "content_sha256": "sha256:fb717343bfccd72a0be40829a8a266dbb8ff19d9c4c4aef7b1b427ef0ba94290",
+      "effects": [
+        "read"
+      ],
+      "id": "library/urt/pr-evidence.cotutorial.md",
+      "source_id": "RECIPES",
+      "source_kind": "artifact",
+      "source_path": "library/urt/pr-evidence.cotutorial.md",
+      "uri": "artifact://library/urt/pr-evidence.cotutorial.md"
+    }
+  ],
+  "entry_count": 21,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "STEPS",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "steps.registry.policy",
+  "spec_sha256": "sha256:c945f30330484a90742e40608c232f943eecbf6034d635b03c10209b131ed64d",
+  "target_schema": "cotutorial.artifacts/registry/v1",
+  "ttl": null
+}

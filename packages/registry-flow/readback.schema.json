@@ -1,0 +1,18 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"urn:cotutorial:atlas:readback:v1",
+ "type":"object",
+ "required":["schema","base","counts","primary","routes","transitions","additional_rules","observed_at","event_at","complete_receipts_verified","production","acceptance","history_coverage","flow_executed","native_operations"],
+ "additionalProperties":false,
+ "$defs":{"counts":{"type":"object","additionalProperties":{"type":"integer","minimum":0}}},
+ "properties":{
+   "schema":{"const":"cotutorial.atlas-readback/v1"},
+   "base":{"const":"r6.106-20270101-140712Z"},
+   "counts":{"$ref":"#/$defs/counts","required":["canonical","local_observed","local_strict","remote_observed","remote_strict","alias_bound","reported_id_or_state_differences"]},
+   "primary":{"$ref":"#/$defs/counts"},"routes":{"$ref":"#/$defs/counts"},"transitions":{"$ref":"#/$defs/counts"},"additional_rules":{"$ref":"#/$defs/counts"},
+   "observed_at":{"type":"array","minItems":2,"maxItems":2,"items":{"type":"string","format":"date-time"}},
+   "event_at":{"type":"null"},"complete_receipts_verified":{"const":0},
+   "production":{"const":"HOLD"},"acceptance":{"const":false},"flow_executed":{"const":false},
+   "history_coverage":{"const":"TWO_OBSERVATIONS_ONLY"},"native_operations":{"const":0}
+ }
+}

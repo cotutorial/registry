@@ -1,0 +1,51 @@
+{
+  "id": "metrics",
+  "nodes": [
+    {
+      "depends_on": [],
+      "gate": "evidence-required",
+      "pin": "sha256:54f59e94080050119da8627efddf0a28bf1ac62a62fb24c4a8c4d9d956c8f8dc",
+      "ref": "urn:cotutorial:atlas:integrity"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:integrity"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:15d4a8223ce59c872bf81dd1ae0a187cd1b39c27ed6c00daff116928e4cccd7f",
+      "ref": "urn:cotutorial:atlas:inventory"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:inventory"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:55b5dd39844126dc994b69d35aaeb2322205d97ef006dc99767c560a32d9341f",
+      "ref": "urn:cotutorial:atlas:history"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:history"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:e2a4665238ec4d5fcaa87aca56ba5821d8a211883105017899d8d894f08b41f9",
+      "ref": "urn:cotutorial:atlas:merge-latency"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:merge-latency"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:2c5c4e891e22059261becfde0d1bd90f67b9fad2e40e786c982c4f44d5914279",
+      "ref": "urn:cotutorial:atlas:queue-alerts"
+    },
+    {
+      "depends_on": [
+        "urn:cotutorial:atlas:queue-alerts"
+      ],
+      "gate": "evidence-required",
+      "pin": "sha256:02c5e48c8f3f479597409fa164555be6cf9fdb726bbd1494dbe39341c43c1c2b",
+      "ref": "urn:cotutorial:atlas:result-gaps"
+    }
+  ]
+}

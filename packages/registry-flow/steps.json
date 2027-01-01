@@ -1,0 +1,213 @@
+[
+  {
+    "assets": {
+      "library/atlas107-readback/01-inventory.cotutorial.md": "2727a07d8c24daa28754df364bc3543ca4371c7dc6220b8357bad0c4af6cba32",
+      "library/atlas107-readback/probe.py": "e1923a4093728f1ddd51fe7ec4c88288f79b1c96243ac0cf6e44644ef155c639"
+    },
+    "definition": "library/atlas107-readback/01-inventory.cotutorial.md",
+    "event_at": null,
+    "id": "inventory",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:inventory:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024432+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:15d4a8223ce59c872bf81dd1ae0a187cd1b39c27ed6c00daff116928e4cccd7f",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:inventory"
+  },
+  {
+    "assets": {
+      "library/atlas107-readback/02-history.cotutorial.md": "d0308deae91e5f29b942c045c379b3fbfdf55b32f381628494171753ff8a1534",
+      "library/atlas107-readback/probe.py": "e1923a4093728f1ddd51fe7ec4c88288f79b1c96243ac0cf6e44644ef155c639"
+    },
+    "definition": "library/atlas107-readback/02-history.cotutorial.md",
+    "event_at": null,
+    "id": "history",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:history:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024569+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:55b5dd39844126dc994b69d35aaeb2322205d97ef006dc99767c560a32d9341f",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:history"
+  },
+  {
+    "assets": {
+      "library/atlas107-readback/03-context.cotutorial.md": "3ed17c730c2056e2aa950264b2113b26dd2e35299c2e9936933721f8ed052f83",
+      "library/atlas107-readback/probe.py": "e1923a4093728f1ddd51fe7ec4c88288f79b1c96243ac0cf6e44644ef155c639"
+    },
+    "definition": "library/atlas107-readback/03-context.cotutorial.md",
+    "event_at": null,
+    "id": "context",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:context:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024609+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:64d98f079e05ebdd334ccf766c6906465e0904033c7039133a17f155cf641d9c",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:context"
+  },
+  {
+    "assets": {
+      "library/atlas107-readback/04-native-local.cotutorial.md": "753bc5ff35b805cd7e40ee85a9b04d8c9a8fa123e0d8b26a39d8c2c6dac39879",
+      "library/atlas107-readback/probe.py": "e1923a4093728f1ddd51fe7ec4c88288f79b1c96243ac0cf6e44644ef155c639"
+    },
+    "definition": "library/atlas107-readback/04-native-local.cotutorial.md",
+    "event_at": null,
+    "id": "native-local",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:native-local:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024649+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:38986d533633afbe568f7be0227c08d7556e225390d1426d71b90f60da3640e9",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:native-local"
+  },
+  {
+    "assets": {
+      "library/atlas107-readback/05-review-plan.cotutorial.md": "cdeedf66244fbafb2db7ed3a182a32c3ede20c6b442adb587e4c00257006e348",
+      "library/atlas107-readback/probe.py": "e1923a4093728f1ddd51fe7ec4c88288f79b1c96243ac0cf6e44644ef155c639"
+    },
+    "definition": "library/atlas107-readback/05-review-plan.cotutorial.md",
+    "event_at": null,
+    "id": "review-plan",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:review-plan:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024682+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:13bdf91d3bbc024612cd280fac99f462fa8e33d6cb00e602619875ef918d66bd",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:review-plan"
+  },
+  {
+    "assets": {
+      "library/atlas107-readback/06-release-evidence.cotutorial.md": "a0e7ab3d6e1d57a9ee260c68bee78d0f303bb7eade7f9a54660203ecc9324e5d",
+      "library/atlas107-readback/probe.py": "e1923a4093728f1ddd51fe7ec4c88288f79b1c96243ac0cf6e44644ef155c639"
+    },
+    "definition": "library/atlas107-readback/06-release-evidence.cotutorial.md",
+    "event_at": null,
+    "id": "release-evidence",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:release-evidence:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024761+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:7c0dfa7700d3ef02fe25721e9a201be73f21ba366989d9476a2b6ff335161e89",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:release-evidence"
+  },
+  {
+    "assets": {
+      "library/integrity/01-integrity.cotutorial.md": "0899027fe0a8cd2422585e4ae890154e526ce71b0f867d2f4ef77505a204b36e",
+      "library/integrity/EVENT-CONTRACT.json": "ffb99fdc85546c97e79a2ea5aafc2d26d465608a1f6ed31a36c2fc0c60bb73ff",
+      "library/integrity/delivery_state.py": "6d245ee80a9e428339e3a82c084898d9607d70fcc6d6becafd303460bbb4423e",
+      "library/integrity/probe.py": "33e4c4068ab47d18e785e582e9676bd2fa12855d3eb3dfe348e163902348ee14"
+    },
+    "definition": "library/integrity/01-integrity.cotutorial.md",
+    "event_at": null,
+    "id": "integrity",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:integrity:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024803+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:54f59e94080050119da8627efddf0a28bf1ac62a62fb24c4a8c4d9d956c8f8dc",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:integrity"
+  },
+  {
+    "assets": {
+      "library/metrics/merge-latency.cotutorial.md": "458e7247d81a70d87f0e07d0a1533cb2a55161ee166aa4b9a731a736f755fd8d",
+      "library/metrics/metrics.py": "50aeefa63b37e06902654b32d7bd57020e98109ddcafcdf3a6d6fec76282839c"
+    },
+    "definition": "library/metrics/merge-latency.cotutorial.md",
+    "event_at": null,
+    "id": "merge-latency",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:merge-latency:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024830+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:e2a4665238ec4d5fcaa87aca56ba5821d8a211883105017899d8d894f08b41f9",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:merge-latency"
+  },
+  {
+    "assets": {
+      "library/metrics/metrics.py": "50aeefa63b37e06902654b32d7bd57020e98109ddcafcdf3a6d6fec76282839c",
+      "library/metrics/queue-alerts.cotutorial.md": "ae6badc8de6eed74488ba8f48efbf54b945a3e89a7c8e16944df4074fde1d368"
+    },
+    "definition": "library/metrics/queue-alerts.cotutorial.md",
+    "event_at": null,
+    "id": "queue-alerts",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:queue-alerts:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024904+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:2c5c4e891e22059261becfde0d1bd90f67b9fad2e40e786c982c4f44d5914279",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:queue-alerts"
+  },
+  {
+    "assets": {
+      "library/metrics/metrics.py": "50aeefa63b37e06902654b32d7bd57020e98109ddcafcdf3a6d6fec76282839c",
+      "library/metrics/result-gaps.cotutorial.md": "06238244d0c76d9e93d084e113e73168ef1cc7e90ae2da47c3765f589c3c5126"
+    },
+    "definition": "library/metrics/result-gaps.cotutorial.md",
+    "event_at": null,
+    "id": "result-gaps",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:result-gaps:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024932+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:02c5e48c8f3f479597409fa164555be6cf9fdb726bbd1494dbe39341c43c1c2b",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:result-gaps"
+  },
+  {
+    "assets": {
+      "library/pr-diagnosis/pr-evidence.cotutorial.md": "d271951705c45b13fdf85e1a5bc0cd225d85c66c938a6418876734c626686718",
+      "library/pr-diagnosis/probe.py": "b3e163e42db29b99753159881a6f975bd4f7887735a798f928bc5e4594ad06cb"
+    },
+    "definition": "library/pr-diagnosis/pr-evidence.cotutorial.md",
+    "event_at": null,
+    "id": "pr-evidence",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:pr-evidence:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.024956+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:6b097248b0bf6d1011a791b1f627659613037c427e0d9f9753a12913d84c7781",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:pr-evidence"
+  },
+  {
+    "assets": {
+      "library/ticket-reconciliation-0.2/selfcheck.py": "a5e9722b8fe98f95bb49c62de24abafe1803722575722ada78e294cd42dd33e6",
+      "library/ticket-reconciliation-0.2/test_reconcile.py": "c78451bd0cce58335484b387a26dc324d2987094296d12018624b7b9887b3c5f",
+      "library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md": "873bc65a5f25fe62587e0d972b038eece3e20d8bb8bdceaca25f10bccd850faa",
+      "zip:ticket-reconciliation-0.2/reconcile.py": "9620560b3c8bb95b87faeb9f2eabdb815506ad876aa537991cf29008384b8ea1"
+    },
+    "definition": "library/ticket-reconciliation-0.2/ticket-reconciliation.cotutorial.md",
+    "event_at": null,
+    "id": "ticket-reconciliation",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:cotutorial:atlas:ticket-reconciliation:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.025015+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:f1c16cb460d8c0a0775d0b3852c1b6618f5a77eeb55fb4181c6959d31618ed4a",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:cotutorial:atlas:ticket-reconciliation"
+  },
+  {
+    "assets": {
+      "library/urt/pr-evidence.cotutorial.md": "fb717343bfccd72a0be40829a8a266dbb8ff19d9c4c4aef7b1b427ef0ba94290"
+    },
+    "definition": "library/urt/pr-evidence.cotutorial.md",
+    "event_at": null,
+    "id": "urt-pr",
+    "inputs_urn": "urn:cotutorial:evidence:v1",
+    "logic_urn": "urn:uritime:urt:artifact-graph:cotutorial:pr-evidence:v1:logic:v1",
+    "observed_at": "2027-01-01T16:14:14.025033+00:00",
+    "outputs_urn": "urn:cotutorial:evidence:v1",
+    "revision": "sha256:f2df34c7d2335bb914da6aa51e7789178d4414c7ea0cf43675e31e4801a8f674",
+    "uri": "proc://cotutorial/tutorial/verify/v1",
+    "urn": "urn:uritime:urt:artifact-graph:cotutorial:pr-evidence:v1"
+  }
+]

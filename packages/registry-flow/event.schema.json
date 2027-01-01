@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"urn:cotutorial:local-receipt:v1",
+ "type":"object",
+ "required":["schema","run_id","mode","started_at","ended_at","event_at","observed_at","correlation","manifest_sha256","output_sha256","selected","diagnostic_executed","native_runtime_executed","native_receipt_verified","flow_executed","acceptance","authority","production","partial","gaps","exit_code"],
+ "properties":{
+  "schema":{"const":"cotutorial.local-receipt/v1"},"run_id":{"type":"string","pattern":"^[0-9a-f]{32}$"},
+  "started_at":{"type":"string","format":"date-time"},"ended_at":{"type":"string","format":"date-time"},
+  "event_at":{"type":["string","null"],"format":"date-time"},"observed_at":{"type":["string","null"],"format":"date-time"},
+  "manifest_sha256":{"$ref":"#/$defs/pin"},"output_sha256":{"$ref":"#/$defs/pin"},
+  "selected":{"type":"boolean"},"diagnostic_executed":{"type":"boolean"},
+  "native_runtime_executed":{"const":false},"native_receipt_verified":{"const":false},"flow_executed":{"const":false},
+  "acceptance":{"const":false},"authority":{"const":false},"production":{"const":"HOLD"},"partial":{"const":true},
+  "gaps":{"type":"array","minItems":1,"items":{"type":"string"}},"exit_code":{"type":"integer"}
+ },
+ "$defs":{"pin":{"type":"string","pattern":"^[a-f0-9]{64}$"}},
+ "if":{"properties":{"diagnostic_executed":{"const":true}}},
+ "then":{"required":["diagnostic_sha256","input_sha256","report_sha256","diagnostic_exit"],"properties":{"selected":{"const":true},"diagnostic_exit":{"const":0},"diagnostic_sha256":{"$ref":"#/$defs/pin"},"input_sha256":{"$ref":"#/$defs/pin"},"report_sha256":{"$ref":"#/$defs/pin"}}}
+}

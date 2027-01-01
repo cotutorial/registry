@@ -1,0 +1,22 @@
+{
+  "READBACK_GAP": {
+    "urn": "urn:cotutorial:flow:inventory",
+    "sha256": "21ce49e1863d6820adc176ccfbfa90034130ab576b49ca25f6ed9c9032b842ac",
+    "request": "exact inventory and history"
+  },
+  "QUEUE_ALERT": {
+    "urn": "urn:cotutorial:flow:metrics",
+    "sha256": "51fca81cdf9152569d308c7ad68167014da682c6d7dee110e61caab48bc449c5",
+    "request": "atlas.metrics-input/v1 runs"
+  },
+  "PR_GAP": {
+    "urn": "urn:cotutorial:flow:pull-request",
+    "sha256": "afa11bfc344849a49f5091060a4a0c5eb59a58a70cff20931ec5560ea74ed524",
+    "request": "atlas.pr-evidence/v1 subject and exact head"
+  },
+  "RECEIPT_GAP": {
+    "urn": "urn:cotutorial:flow:tickets",
+    "sha256": "f296fe3ef802dc5456db5a4731cb90959d271b455ff2e053d3f5499b5881d622",
+    "request": "identity receipt and matching history"
+  }
+}
