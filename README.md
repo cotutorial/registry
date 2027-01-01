@@ -2,7 +2,14 @@
 
 Registered CoTutorial steps and flows with exact content pins. A selector maps a known anomaly to one of these flows.
 
-Status: experimental. The Registry & Flow module has not been added yet.
+Status: experimental. The Registry & Flow 0.4 module is in [packages/registry-flow](packages/registry-flow/README.md).
+
+It needs Bash, GNU coreutils and Python 3.11 or later, and no extra packages. Check the files and run the offline tests:
+
+    cd packages/registry-flow
+    bash start.sh
+
+Docker, a live registry and URI Bus have not been tested.
 
 A flow listed here is a reference, not a permission. Nothing in this repository runs a ticket, a deployment or a remote change.
 
